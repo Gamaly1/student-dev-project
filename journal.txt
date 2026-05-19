@@ -1,0 +1,25 @@
+JOURNAL – student-dev-project
+Auteur : François Gamaly Lopez
+Date   : Mai 2026
+---------------------------------------
+
+Étape 1 : Création du dossier du projet localement et initialisation du dépôt Git avec "git init".
+
+Étape 2 : Création du fichier index.html contenant ma présentation, mes compétences et ma formation.
+
+Étape 3 : Création du fichier journal.txt pour documenter les étapes du travail.
+
+Étape 4 : Premier commit enregistré avec les deux fichiers de base (index.html et journal.txt).
+
+Étape 5 : Modification du fichier index.html pour ajouter la section "Contact", puis deuxième commit.
+
+Étape 6 : Ajout d'une compétence supplémentaire (GitHub) dans index.html, puis troisième commit.
+
+Étape 7 : Création du dépôt distant sur GitHub sous le nom "student-dev-project".
+
+Étape 8 : Association du dépôt local au dépôt distant avec "git remote add origin".
+
+Étape 9 : Envoi de l'ensemble du projet sur GitHub avec "git push".
+
+Difficulté rencontrée : Lors de la première connexion à GitHub, il a fallu configurer le nom
+d'utilisateur et l'adresse e-mail Git avant de pouvoir effectuer le premier commit.
